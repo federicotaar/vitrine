@@ -13,11 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="#build-it">Build it</a> ·
-  <a href="docs/tweaks.md">Hack on it</a>
-</p>
-
-<p align="center">
   <img src="docs/screenshots/now-playing.webp" width="16%" alt="Full screen player with lyrics">
   <img src="docs/screenshots/album.webp" width="16%" alt="Album">
   <img src="docs/screenshots/playlist.webp" width="16%" alt="Playlist">
