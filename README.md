@@ -8,7 +8,6 @@
   <img src="https://img.shields.io/badge/9.1.90-supported-555555?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify 9.1.90 supported">
   <img src="https://img.shields.io/badge/9.2.0%20%7C%209.2.2%20%7C%209.2.4%20%7C%209.2.6-likely%20works-555555?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify 9.2.0, 9.2.2, 9.2.4 and 9.2.6 likely work">
   <img src="https://img.shields.io/badge/Objective--C-3A95E3?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/License-GPL_v3-blue?style=for-the-badge" alt="GPL-3.0">
 </p>
 
